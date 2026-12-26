@@ -7,7 +7,7 @@ login:
 Console.Write("Enter your name: ");
 string name=Console.ReadLine();
 
-Console.Write("Enter your Password: ");
+Console.Write("Enter your Password: ");//
 string password = Console.ReadLine();
  
 Console.Write("Save Username? (y/n): ");
