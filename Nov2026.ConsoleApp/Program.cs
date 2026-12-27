@@ -24,5 +24,31 @@ if (!isSuccess)
 
 
 
-Console.WriteLine("Press any key to continue...");
+
+Console.WriteLine("1. View Profile");
+Console.WriteLine("2. Edit Profile");
+Console.WriteLine("3. Logout");
+
+home:
+Console.Write("Enter Your Choice: ");
+string choice= Console.ReadLine();
+switch (choice)
+{
+    case "1":
+        Console.WriteLine("View Profile Selected.");
+        break;
+    case "2":
+        Console.WriteLine("Edit Profile Selected.");
+        break;
+    case "3":
+        Console.WriteLine("Logout Selected.");
+        goto login;
+      default:
+       Console.WriteLine("Invalid choice.");
+        goto home;
+}
+
+
+
+//Console.WriteLine("Press any key to continue...");
 Console.ReadLine();
